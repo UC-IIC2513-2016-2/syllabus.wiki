@@ -1,5 +1,3 @@
-# Getting Started
-
 Hay varias herramientas que necesitarás para este curso. Aquí te daremos algunos tips o consejos respecto a cómo instalar y comenzar a utilizar las más importantes.
 
 * [Ambiente a utilizar](#ambiente-a-utilizar)

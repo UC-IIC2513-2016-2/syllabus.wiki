@@ -1,5 +1,3 @@
-# Git
-
 Si no sabes cómo utilizar `git`, este es un buen punto de partida:
 https://try.github.io/
 
